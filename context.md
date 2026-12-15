@@ -41,6 +41,17 @@
 - 多 Agent 共享同一份 CORE / spec / INDEX
 - 不在前缀里放随时间变化的内容（时间戳、今天日志）
 
+## 日志压缩与归档（省 token）
+
+- `.embedded/validation-log.md`：只追加一行事件；**超过 200 行或 8KB** 时，旧内容移到 `.embedded/archive/validation-log-YYYY-MM.md`，只保留最近 20 行 + 3 行摘要。
+- `.embedded/resume.md`：覆盖写，≤10 行，永不增长。
+- 归档文件不自动加载，需要时再 grep。
+
+## 前缀缓存的真实条件
+
+- 只有稳定内容（`CORE.md` + 当前阶段 `SKILL.md`）放前缀且**内容不变**，宿主的前缀缓存才会命中。
+- 每条消息只在最后追加动态内容；不要在每轮重复贴 CORE / spec / INDEX 全文。
+- 时间戳、日志、diff 不要进稳定前缀。
 ## Prompt 组装顺序
 
 ```

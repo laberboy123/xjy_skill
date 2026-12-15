@@ -39,6 +39,7 @@
 - 不整篇读代码：先 grep / AST 骨架，再只读相关函数
 - 工具输出先过滤：只回传失败项、计数、摘要
 - 新会话先读 `.embedded/resume.md`，再按需读 `spec`/`INDEX`
+- 日志定期压缩：`.embedded/validation-log.md` 超过 200 行或 8KB → 归档旧内容，留最近 20 行 + 摘要
 
 ## 文档落盘位置
 

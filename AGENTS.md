@@ -15,6 +15,7 @@
 3. 工具先跑再压缩：只把失败项、计数、摘要给模型（如 `... | grep -E "error|warning|FAIL" | head -50`）。
 4. 稳定规则（`CORE.md`）放 prompt 前缀用于缓存；动态内容（diff、日志）放后面。
 5. 同一会话不重复读同一文件；`.embedded/resume.md` 是跨会话索引。
+6. 日志定期压缩：`.embedded/validation-log.md` 超过 200 行或 8KB → 归档旧内容到 `.embedded/archive/`，只留最近 20 行 + 3 行摘要。
 
 ## 工作规则
 

@@ -1,5 +1,13 @@
 # 变更记录
 
+## v0.8.2 — 2026-12-15
+
+按“省 token”三项要求调整提示词与规则：
+
+- **稳定内容真正进前缀**：`work-prompt.md` 明确第一条消息只放 `CORE.md` 稳定前缀，之后每轮不再重贴/重读；`context.md` 新增「前缀缓存的真实条件」（前缀不变才命中；动态内容只追加在末尾）。
+- **通用工程常识归 CORE.md**：`work-prompt.md` 删除与 `CORE.md` 重复的通用底线（接口/超时/ISR 等），只保留本项目特有要求。
+- **日志定期压缩归档**：`validation-log.md` 超过 200 行或 8KB → 归档到 `.embedded/archive/validation-log-YYYY-MM.md`，保留最近 20 行 + 3 行摘要；同步写入 `context.md`、`AGENTS.md`、`retro`、`workflow.md`、`resume-prompt.md`。
+- `resume-prompt.md` 增加：先读一次 CORE；日志先检查是否需归档；每轮只追加动态内容。
 ## v0.8.1 — 2026-12-15
 
 补充三类提示词，并更新技能流程入口：

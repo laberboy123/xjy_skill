@@ -61,5 +61,6 @@ docs/                     交付物，进仓库
    类型：`stuck` / `wrong` / `miss` / `route` / `good` / `skip`
 
 2. 覆盖写 `.embedded/resume.md`（≤10 行）：阶段 / 本轮 / 下一步 / 未决 / 决策 / 坑 / 指针。
+3. 日志压缩：`.embedded/validation-log.md` 超过 200 行或 8KB → 归档到 `.embedded/archive/`，留最近 20 行 + 3 行摘要。
 
 > `good` 也要记：只记问题会让判据越改越严，且失去“该退役哪些”的对照组。
