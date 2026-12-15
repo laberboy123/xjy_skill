@@ -1,13 +1,22 @@
-# 新会话续接提示词
+# 新会话续接提示词（上下文满 / 重开对话）
+
+> 上下文快满时，先让当前 agent 做完下面这句再开新会话：
+>
+> ```text
+> 上下文快满了。请先更新 .embedded/resume.md（10 行），提交已完成的代码，然后结束。
+> ```
+>
+> 如果没来得及更新，新会话用下面的提示词重建。
 
 ```text
 继续这个项目。先不要写代码，按顺序：
 
-1. 读 .embedded/resume.md（没有就直说）。
+1. 读 .embedded/resume.md（没有就直说，从代码、spec 和 git 重建）。
 2. 读 docs/spec.md 第 1 段和第 3 段。
 3. 读 docs/INDEX.md（只看相关部分）。
 4. 读 .embedded/validation-log.md 最后 10 行。
-5. 用五句话说清并等我确认：
+5. 跑 git status 和 git log -5 --oneline，核对代码实际状态。
+6. 用五句话说清并等我确认：
    - 当前阶段与阶段内进度
    - 上一轮做了什么、做到哪
    - 下一步（具体到文件/函数/spec 条目号）
@@ -15,6 +24,8 @@
    - 与 resume.md 对不上的地方
 
 对不上时：状态以代码和 git 为准，需求以 spec 为准，resume.md 只是索引。
+如果发现项目还是旧技能结构，或没有 docs/spec.md：
+先按 validation/onboard-prompt.md 对接，不要直接改代码。
 确认后再动手。若 resume.md 缺失或明显过期，先用 10 行重建它。
 ```
 

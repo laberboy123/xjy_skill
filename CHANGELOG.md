@@ -1,5 +1,13 @@
 # 变更记录
 
+## v0.8.1 — 2026-12-15
+
+补充三类提示词，并更新技能流程入口：
+
+- `validation/work-prompt.md`：首次开始开发版。明确没有 spec 时先用 `spec` 技能；老项目/无技能项目先走 `onboard-prompt.md`。
+- `validation/resume-prompt.md`：上下文满后重开对话版。新增 `git status` / `git log` 核对；发现旧结构/缺 spec 时先走 onboarding。
+- 新增 `validation/onboard-prompt.md`：老项目（v0.1–v0.7 旧技能）或开发中未用技能的项目如何对接 v0.8：只读盘点 → 旧技能/文档映射 → 只补缺文档 → 输出清单等确认；旧验证日志块另存 archive 并转一行格式。
+- README 提示词入口更新。
 ## v0.8.0 — 2026-12-15
 
 精简重构（解决臃肿与 token 消耗）：

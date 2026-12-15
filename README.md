@@ -102,8 +102,9 @@
 
 ## 提示词
 
-- 日常干活：[validation/work-prompt.md](validation/work-prompt.md)
-- 新会话续接：[validation/resume-prompt.md](validation/resume-prompt.md)
+- 开始开发：[validation/work-prompt.md](validation/work-prompt.md)
+- 上下文满后续接：[validation/resume-prompt.md](validation/resume-prompt.md)
+- 老项目 / 无技能项目对接：[validation/onboard-prompt.md](validation/onboard-prompt.md)
 - 稳定层前缀：[CORE.md](CORE.md)
 
 ## 与开源仓库的关系
