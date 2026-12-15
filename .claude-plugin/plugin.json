@@ -1,6 +1,6 @@
 {
   "name": "embedded-skills",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "嵌入式工程技能库（精简版 v0.8.0）：8 段闭环，按信息架构按需加载。",
   "author": {
     "name": "xjy"
